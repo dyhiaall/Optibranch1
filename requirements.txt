@@ -1,0 +1,7 @@
+streamlit>=1.55
+numpy
+pandas
+scipy
+matplotlib
+reportlab
+openpyxl
